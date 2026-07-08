@@ -1,28 +1,25 @@
-# privacy-policy-learnflags
+# Privacy Policy
 
-Privacy Policy
+Privacy Policy for the **Learn Flags** application.
 
-Privacy policy of the Learn Flags application.
-1. Data Collection
+## 1. Data Collection
 
-The application does not require 
-login and does not collect any personal data from users.
-2. Technical Data
+The application does not require user registration or login and does not collect any personal data.
 
-The application does not store 
-or share user data with third parties.
-3. Ads and Analytics
+## 2. Technical Data
 
-The application does not use any
-advertisements or analytics tools.
+The application does not store, process, or share any user data with third parties.
 
+## 3. Ads and Analytics
 
-4. Contact
-For any questions regarding privacy,
-please contact us at:
-hb.apps.dev@gmail.com
+The application does not display advertisements and does not use any analytics or tracking tools.
 
+## 4. Contact
 
-5. Changes to the Privacy Policy
+If you have any questions regarding this Privacy Policy, you can contact us at:
 
-This privacy policy may be updated in the future. Any changes will be published on this page. 
+**Email:** hb.apps.dev@gmail.com
+
+## 5. Changes to This Privacy Policy
+
+This Privacy Policy may be updated from time to time. Any changes will be published on this page.
